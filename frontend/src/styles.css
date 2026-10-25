@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-ink: #0f172a; --color-canvas: #f6f8fc; --color-brand: #3157d5; }
+body { margin: 0; min-width: 320px; background: #f6f8fc; color: #0f172a; }
+button, input, textarea { font: inherit; }
